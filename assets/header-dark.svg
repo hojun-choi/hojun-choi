@@ -1,21 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-label="Hojun Choi — Backend Developer">
-  <rect x="1" y="1" width="878" height="146" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.2"/>
-  <rect x="1" y="1" width="6" height="146" rx="3" fill="#4A74B0"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192" width="100%" role="img" aria-label="필요한 복잡성만 남기는 개발자, 최호준입니다.">
+  <style>
+    .font-sans {
+      font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      fill: #8b949e;
+      opacity: 0;
+      animation: fadeUp 0.55s ease-out 0.05s forwards;
+    }
+    .title-sub {
+      font-size: 26px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+      fill: #8b949e;
+      opacity: 0;
+      animation: fadeUp 0.65s ease-out 0.15s forwards;
+    }
+    .title-main {
+      font-size: 31px;
+      font-weight: 700;
+      letter-spacing: -0.035em;
+      fill: #f0f6fc;
+      opacity: 0;
+      animation: fadeUp 0.65s ease-out 0.25s forwards;
+    }
+    .meta {
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      fill: #7d8590;
+      opacity: 0;
+      animation: fadeUp 0.65s ease-out 0.38s forwards;
+    }
+    .dot {
+      fill: #3fb950;
+      animation: pulse 2.8s ease-in-out infinite;
+    }
+    .accent-line {
+      stroke: #f0f6fc;
+      stroke-width: 1.5;
+      stroke-dasharray: 56;
+      stroke-dashoffset: 56;
+      animation: draw 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.4s forwards;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes draw {
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .eyebrow, .title-sub, .title-main, .meta { opacity: 1; animation: none; }
+      .dot { animation: none; }
+      .accent-line { stroke-dashoffset: 0; animation: none; }
+    }
+  </style>
 
-  <!-- Monogram -->
-  <rect x="34" y="38" width="64" height="64" rx="10" fill="#1E3A5F" stroke="#4A74B0" stroke-width="1.2"/>
-  <text x="66" y="79" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#F0F6FC" text-anchor="middle" letter-spacing="1">HJ</text>
+  <circle class="dot" cx="5" cy="26" r="3.5" />
+  <text class="font-mono eyebrow" x="17" y="30">BACKEND DEVELOPER · HOJUN CHOI</text>
 
-  <!-- Name & Role -->
-  <text x="120" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', sans-serif" font-size="26" font-weight="700" fill="#F0F6FC">최호준</text>
-  <text x="206" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" fill="#8B949E">Hojun Choi</text>
-  <text x="120" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#79A6DC">Backend Developer · Real-Time Systems · PostgreSQL &amp; Redis</text>
-  <text x="120" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#8B949E">Soongsil University · AI Software · Building reliable backend and trading infrastructure</text>
+  <text class="font-sans title-sub" x="0" y="76">필요한 복잡성만 남기는 개발자,</text>
+  <text class="font-sans title-main" x="0" y="116">최호준입니다.</text>
 
-  <!-- Right Meta Pills -->
-  <rect x="670" y="42" width="178" height="26" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="759" y="59" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="600" fill="#79A6DC" text-anchor="middle">Go · Node.js · Spring</text>
+  <text class="font-mono meta" x="0" y="150">Real-time Data Processing · Concurrency Control · Data Consistency</text>
 
-  <rect x="670" y="78" width="178" height="26" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <text x="759" y="95" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2" font-weight="600" fill="#C9D1D9" text-anchor="middle">PostgreSQL · Redis</text>
+  <line x1="0" y1="182" x2="840" y2="182" stroke="#21262d" stroke-width="1" />
+  <line class="accent-line" x1="0" y1="182" x2="56" y2="182" />
 </svg>
