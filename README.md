@@ -4,14 +4,6 @@
   <img alt="필요한 복잡성만 남기는 개발자, 최호준" src="assets/header-light.svg" width="100%" />
 </picture>
 
-<sub>
-  <a href="mailto:dhgyd0221@gmail.com">dhgyd0221@gmail.com</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/hojun-choi/crosscarry-lab-public">CrossCarry-Lab</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/hojun-choi/hyper-trade-public">Hyper-Trade</a>
-</sub>
-
 <br />
 
 ## About Me
